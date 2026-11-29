@@ -96,3 +96,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-11-27** Versión 1.0.0. Decisiones del usuario, que terminó el juego con la 0.9.3:
   - Se cierran los puntos de PENDING «Para la prueba en el juego»: se vieron bien en pantalla, sin cambios. Eran los textos movidos del ejecutable, la lista corta de lugares, «MP usado: %s%s», los rótulos de menú más largos que el inglés, y «Se obtuvo.» / «No puedes tener».
   - Los botones e imágenes con texto (OK, CANCEL, ON/OFF, «Time of Fire»…) y los videos `TEXT0`/`TEXT1` quedan en inglés en la 1.0.0. Redibujarlos sería otra versión.
+- **2026-11-29** `dialogo/1970#092`-`#094` (PENDING, «Del japonés»): quedan como están en la 1.0.0, con Evans como hablante. El usuario terminó el juego con la traducción y no hay nada que cambiar.
