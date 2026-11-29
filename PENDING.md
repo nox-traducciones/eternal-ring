@@ -14,7 +14,7 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 ## Del japonés
 
-- [ ] `dialogo/1970#092`-`#094` (mapa de hablantes): el mapa las da a Evans como «segura», pero en japonés parecen tres voces: #092 «さてと、そろそろ寝るとするか» (masculina, llana), #093 «あら、もうこんな時間» («あら» suele ser femenino: ¿Marie Fowler?), #094 «やれやれ、今日も無事に過ごせましたね» (cortés, como Evans). Si #093 es de Marie, «Wow, look at the time.» no cambia en español, pero el mapa sí.
+(Nada por ahora.)
 
 ## De los lotes
 
