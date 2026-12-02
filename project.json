@@ -1,26 +1,38 @@
 {
   "title": "Eternal Ring",
   "platform": "PS2",
-  "translated_from": "Inglés oficial",
-  "owner": "FromSoftware",
   "platform_long": "PlayStation 2",
-  "game_version": "PAL europea (SLES-50051)",
-  "untranslated": "Botones e imágenes con texto, videos, logos y pantalla de título",
+  "game_version": "PAL EUR (SLES-50051)",
+  "translated_from": "Inglés",
+  "untranslated": [
+    "Botones e imágenes con texto",
+    "Videos",
+    "Logos y pantalla de título"
+  ],
+  "owner": "FromSoftware",
   "tagline": "Un RPG de acción en primera persona en el que creas tus propios anillos mágicos combinando gemas.",
-  "requirements": "Necesitas tu propia copia de Eternal Ring para PlayStation 2, versión PAL europea en inglés (SLES-50051), en una imagen .iso.",
+  "requirements": [
+    "Copia propia de Eternal Ring para PS2, versión PAL EUR en inglés (`SLES-50051`).",
+    "Imagen en formato `.iso`."
+  ],
   "install": [
     {
       "system": "Windows",
       "steps": [
-        "Descarga el .zip de la [última versión](https://github.com/nox-traducciones/eternal-ring/releases/latest) y descomprímelo.",
-        "Abre **Instalar Eternal Ring en español.exe**, arrastra tu .iso a la ventana y presiona Enter. Si Windows avisa que protegió tu equipo, elige **Más información** y **Ejecutar de todas formas** (el programa no está firmado).",
-        "Al lado de tu copia aparece otra, traducida: «Eternal Ring (Español).iso». Ábrela en PCSX2. La original no se toca."
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/eternal-ring/releases/latest).",
+        "Abre **Instalar Eternal Ring en español.exe**, arrastra tu `.iso` a la ventana y pulsa **Enter**.",
+        "Abre el archivo generado `Eternal Ring (Español).iso` en PCSX2 o en tu consola."
+      ],
+      "notes": [
+        "Tu `.iso` original no se modifica.",
+        "Si Windows muestra un aviso de seguridad, elige **Más información** > **Ejecutar de todas formas** (el instalador no está firmado)."
       ]
     },
     {
       "system": "Linux o macOS",
       "steps": [
-        "Descarga el .zip de la [última versión](https://github.com/nox-traducciones/eternal-ring/releases/latest), descomprímelo y, en su carpeta, con tu ISO al lado:"
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/eternal-ring/releases/latest).",
+        "Coloca tu `.iso` en la misma carpeta y ejecuta:"
       ],
       "code": "xdelta3 -d -s \"Eternal Ring.iso\" eternal-ring-esp-*.xdelta \"Eternal Ring (Español).iso\""
     }
