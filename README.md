@@ -8,18 +8,25 @@ Los botones e imágenes con texto, los videos, los logos y la pantalla de títul
 ## Instalar
 
 <!-- loc:install -->
-Necesitas tu propia copia de Eternal Ring para PlayStation 2, versión PAL europea en inglés (SLES-50051), en una imagen .iso.
+**Requisitos:**
+
+- Copia propia de Eternal Ring para PS2, versión PAL EUR en inglés (`SLES-50051`).
+- Imagen en formato `.iso`.
 
 **Windows:**
 
-1. Descarga el .zip de la [última versión](https://github.com/nox-traducciones/eternal-ring/releases/latest) y descomprímelo.
-2. Abre **Instalar Eternal Ring en español.exe**, arrastra tu .iso a la ventana y presiona Enter. Si Windows avisa que protegió tu equipo, elige **Más información** y **Ejecutar de todas formas** (el programa no está firmado).
-3. Al lado de tu copia aparece otra, traducida: «Eternal Ring (Español).iso». Ábrela en PCSX2. La original no se toca.
+1. Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/eternal-ring/releases/latest).
+2. Abre **Instalar Eternal Ring en español.exe**, arrastra tu `.iso` a la ventana y pulsa **Enter**.
+3. Abre el archivo generado `Eternal Ring (Español).iso` en PCSX2 o en tu consola.
+
+- Tu `.iso` original no se modifica.
+- Si Windows muestra un aviso de seguridad, elige **Más información** > **Ejecutar de todas formas** (el instalador no está firmado).
 
 <details>
 <summary>Linux o macOS</summary>
 
-1. Descarga el .zip de la [última versión](https://github.com/nox-traducciones/eternal-ring/releases/latest), descomprímelo y, en su carpeta, con tu ISO al lado:
+1. Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/eternal-ring/releases/latest).
+2. Coloca tu `.iso` en la misma carpeta y ejecuta:
 
 ```sh
 xdelta3 -d -s "Eternal Ring.iso" eternal-ring-esp-*.xdelta "Eternal Ring (Español).iso"
